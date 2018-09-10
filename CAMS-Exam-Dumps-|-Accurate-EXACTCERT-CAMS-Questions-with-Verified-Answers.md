@@ -4,7 +4,7 @@ Because of IT-certification provider charge very high examination fee from the c
 
 ## Practice, prepare and Pass This CAMS CERTIFIED ANTI-MONEY LAUNDERING SPECIALIST Exam
 
-This software contains user-friendly interface. EXACTCERT provide your [https://www.exactcert.com/CAMS-exam-questions.html](https://www.exactcert.com/CAMS-exam-questions.html) and CAMS Test Engine software. You can check any ACAMS CAMS question’s answer during the practice session. Our software creates the same environment that user will experience in the actual AML CERTIFICATION CAMS exam. You can also set the time and start exam to see if you can complete the exam writing time and get enough marks. You can check the report at the end of every practice session.
+This software contains user-friendly interface. EXACTCERT provide your [ACAMS CAMS Braindumps Practice Guide](https://www.exactcert.com/CAMS-exam-questions.html) and CAMS Test Engine software. You can check any ACAMS CAMS question’s answer during the practice session. Our software creates the same environment that user will experience in the actual AML CERTIFICATION CAMS exam. You can also set the time and start exam to see if you can complete the exam writing time and get enough marks. You can check the report at the end of every practice session.
 
 Get Cams Exam Dumps PDF Questions Answers file: [https://www.exactcert.com/CAMS-exam-questions.html ](https://www.exactcert.com/CAMS-exam-questions.html)
 
